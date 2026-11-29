@@ -130,6 +130,24 @@
       ],
       "step": 7,
       "state": "complete"
+    },
+    {
+      "tensor": "M",
+      "columns": [
+        2,
+        4
+      ],
+      "step": 7,
+      "state": "staged"
     }
-  ]
+  ],
+  "mapping": {
+    "source": "four",
+    "target": "two",
+    "permutation": [
+      1,
+      0
+    ],
+    "alias": "tied"
+  }
 }
