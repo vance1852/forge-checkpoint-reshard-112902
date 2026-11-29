@@ -1,0 +1,5 @@
+tensor W shape [4,4] layout row
+view tied = transpose(W)
+tensor M optimizer_of W layout column
+save step at four by tile rows 2
+load two by tile cols 2

@@ -1,0 +1,135 @@
+{
+  "tensors": {
+    "W": [
+      4,
+      4
+    ],
+    "M": [
+      4,
+      4
+    ]
+  },
+  "shards": [
+    {
+      "tensor": "W",
+      "epoch": 1,
+      "step": 7,
+      "rect": [
+        0,
+        2,
+        0,
+        4
+      ],
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "tensor": "W",
+      "epoch": 1,
+      "step": 7,
+      "rect": [
+        2,
+        4,
+        0,
+        4
+      ],
+      "values": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "tensor": "M",
+      "epoch": 1,
+      "step": 6,
+      "rect": [
+        0,
+        4,
+        0,
+        2
+      ],
+      "values": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "tensor": "M",
+      "epoch": 1,
+      "step": 7,
+      "rect": [
+        0,
+        4,
+        2,
+        4
+      ],
+      "values": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "late": {
+    "tensor": "M",
+    "epoch": 1,
+    "step": 7,
+    "rect": [
+      0,
+      4,
+      0,
+      2
+    ],
+    "values": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "target": {
+    "singleBufferValues": 8,
+    "writeOrder": "column",
+    "aliasAllowed": true
+  },
+  "receipts": [
+    {
+      "tensor": "W",
+      "columns": [
+        0,
+        2
+      ],
+      "step": 7,
+      "state": "complete"
+    }
+  ]
+}
